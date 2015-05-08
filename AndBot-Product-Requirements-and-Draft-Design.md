@@ -80,7 +80,7 @@ We MAY also find some 3rd-party implementations in ROS world.
  * Electronic compass
 * Drive base wheels and construct and update a map
 * We MAY leverage ROS navigation stack,
-** Refer to: http://wiki.ros.org/navigation
+ * Refer to: http://wiki.ros.org/navigation
 
 ## Path Planning Module
 * The robot will be requested by any reason (scheduled notifications, real-time called by beacon ...etc) to move to specified locations.
@@ -91,7 +91,7 @@ We MAY also find some 3rd-party implementations in ROS world.
 ## Object Recognition and Position Measurement Module
 * The robot should be able to recognized "who" so that it can try to close to the "right" person.
 * We can leverage openCV template matching by preset face image
-** Refer to: http://docs.opencv.org/doc/tutorials/imgproc/histograms/template_matching/template_matching.html
+ * Refer to: http://docs.opencv.org/doc/tutorials/imgproc/histograms/template_matching/template_matching.html
 * The robot also must to able to recognize several specific objects, e.g., cups, bowls, door knob ...etc
 * Must able to measure relative positions between the object and the robot.
 
@@ -100,21 +100,21 @@ We MAY also find some 3rd-party implementations in ROS world.
 * Then we can leverage the inverse kinematics technology to have the robot arms and grasp to rotated to desired angles to get the object.
 * Even more, the robot can carry the object and put it to somewhere desinated. 
 * There are some mature technologies we can use, e.g., 
-** Denavit Hartenberg (DH) parameters and Inverse Jacobian technique.
+ * Denavit Hartenberg (DH) parameters and Inverse Jacobian technique.
 
 ## Speech Interactions Module
 * This is something like "Siri" or "Okay, Google". We should make a "Okay, Andy".
 * We can leverage Android's SpeechRecognizer service
-** Refer to: http://developer.android.com/reference/android/speech/SpeechRecognizer.html
+ * Refer to: http://developer.android.com/reference/android/speech/SpeechRecognizer.html
 * Full speech conversation is too difficult. Instead, we can do only retrieve commands by keywords 
 * If necessary, the robot should respond with speech, e.g., "Yes, master".
-** We can leverage Android's TextToSpeech service 
-** Refer to: http://developer.android.com/reference/android/speech/tts/TextToSpeech.html
+ * We can leverage Android's TextToSpeech service 
+ * Refer to: http://developer.android.com/reference/android/speech/tts/TextToSpeech.html
 
 ## Video call and Control module
 * This is for video call and remote robot control. 
 * We can leverage "webrtc" technology to establish P2P video calls, which can penetrate most NAT/FW.
-** Refer to: http://www.webrtc.org/native-code/android
+ * Refer to: http://www.webrtc.org/native-code/android
 * We can leverage some open public ICE servers so that there will be only limited server cost
 * Need come up our signaling server, which can use websocket + NodeJS server
-(I've done all of these, plz check https://www.youtube.com/watch?v=oUA1jU1VvC0)  
+ *(KKuei: I've done all of these before, plz check https://www.youtube.com/watch?v=oUA1jU1VvC0)  
