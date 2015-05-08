@@ -76,11 +76,12 @@ We MAY also find some 3rd-party implementations in ROS world.
 * May need to add some "standard sensor suite" including:
  * Infrared
  * Ultra-Sound
- * LiDAR
+ * LiDAR (the most important one)
  * Electronic compass
 * Drive base wheels and construct and update a map
 * We MAY leverage ROS gmapping module
- * Refer to: http://wiki.ros.org/robotino_navigation/Tutorials/Mapping%20with%20Robotino
+ * http://wiki.ros.org/robotino_navigation/Tutorials/Mapping%20with%20Robotino
+ * http://wiki.ros.org/loam_back_and_forth
 
 ## Path Planning Module
 * The robot will be requested by any reason (scheduled notifications, real-time called by beacon ...etc) to move to specified locations and control the orientation.
