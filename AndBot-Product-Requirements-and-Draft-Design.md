@@ -4,7 +4,7 @@ Based on PM's defined feature list and user scenarios, this document will try to
 Any alternative solutions will be welcome and appreciated.
  
 # User Scenarios
-All the user scenarios will be separated into following three categories:
+Those user scenarios are wrote by PM. They are separated into following three categories:
 ## Home Care
 ### Clock Alarm to morning call or take medicine
 * Preset scheduled alarm via tablet
