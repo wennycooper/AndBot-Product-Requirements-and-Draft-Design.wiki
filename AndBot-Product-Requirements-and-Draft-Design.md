@@ -59,25 +59,25 @@ All the user scenarios will be separated into following three categories:
 * When the robot detected flame, it must trigger loud alarm speaker. 
 
 # System Architecture
-Here is the proposed system architecture:
+Here is the proposed system architecture: 
 All the intelligent modules will be on tablet or on optional ROS board.
 ![](https://docs.google.com/drawings/d/1OLJy2XtJEqDVM9ngFmSA43X3o70QNqNm0j4HAXmmKoQ/pub?w=980&h=848)
 
 
 # Technical Solutions in Modules
-To archieve above user scenarios, the following modules needs to be implemented. 
-All the module MAY be executed on tablet or on another microprocessor board. 
-Maybe we can find some 3rd-party implementations in ROS. 
+To archieve above user scenarios, the following modules needs to be implemented.  
+All the module MAY be executed on tablet or on another microprocessor board.  
+We MAY also find some 3rd-party implementations in ROS world.  
 
 ## SLAM Module
 * SLAM stands for "Simultaneous Localization and Mapping"
 * The robot must be able to move autonomously
 * The robot must be able to construct and update a map on an unknown environment while simultaneously keeping track its location.
 * May need to add some "standard sensor suite" including:
-** Infrared
-** Ultra-Sound
-** LiDAR
-** Electronic compass
+ * Infrared
+ * Ultra-Sound
+ * LiDAR
+ * Electronic compass
 * Drive base wheels and construct and update a map
 * We MAY leverage ROS navigation stack,
 ** Refer to: http://wiki.ros.org/navigation
