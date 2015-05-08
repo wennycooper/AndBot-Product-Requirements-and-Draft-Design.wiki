@@ -65,7 +65,7 @@ All the intelligent modules will be on tablet or on optional ROS board.
 
 
 # Technical Solutions in Modules
-To archieve above user scenarios, the following modules needs to be implemented.  
+To achieve above user scenarios, the following modules needs to be implemented.  
 All the module MAY be executed on tablet or on another microprocessor board.  
 We MAY also find some 3rd-party implementations in ROS world.  
 
@@ -83,17 +83,17 @@ We MAY also find some 3rd-party implementations in ROS world.
  * Refer to: http://wiki.ros.org/navigation
 
 ## Path Planning Module
-* The robot will be requested by any reason (scheduled notifications, real-time called by beacon ...etc) to move to specified locations.
+* The robot will be requested by any reason (scheduled notifications, real-time called by beacon ...etc) to move to specified locations and control the orientation.
 * The robot should be able to plan a path (based on above map) to move.
 * While it encountered any unexpected obstacle, it should be able to generate new route and keeping move.
 
 
 ## Object Recognition and Position Measurement Module
 * The robot should be able to recognized "who" so that it can try to close to the "right" person.
-* We can leverage openCV template matching by preset face image
+* We can leverage OpenCV template matching by preset face images
  * Refer to: http://docs.opencv.org/doc/tutorials/imgproc/histograms/template_matching/template_matching.html
-* The robot also must to able to recognize several specific objects, e.g., cups, bowls, door knob ...etc
-* Must able to measure relative positions between the object and the robot.
+* The robot also must be able to recognize several specific objects, e.g., cups, bowls, door knob ...etc
+* Must be able to measure relative positions between the object and the robot.
 
 ## Inverse Kinematics Module
 * As above, once we know the relative positions, we can have wheels to move to close to the object or person.
@@ -112,7 +112,7 @@ We MAY also find some 3rd-party implementations in ROS world.
  * Refer to: http://developer.android.com/reference/android/speech/tts/TextToSpeech.html
 
 ## Video call and Control module
-* This is for video call and remote robot control. 
+* This is for remove video surveillance scenario. 
 * We can leverage "webrtc" technology to establish P2P video calls, which can penetrate most NAT/FW.
  * Refer to: http://www.webrtc.org/native-code/android
 * We can leverage some open public ICE servers so that there will be only limited server cost
