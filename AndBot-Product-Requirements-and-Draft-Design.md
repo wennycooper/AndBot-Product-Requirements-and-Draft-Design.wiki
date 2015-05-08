@@ -17,7 +17,7 @@ Those user scenarios are wrote by PM. They are separated into following three ca
 
 ### In-Door exercise
 * User initiate the program
-* The robot begin to bring everybody together to singing and dancing
+* The robot begins to bring everybody together to singing and dancing
 * With arms movement, head and wheels rotation. 
 
 ### Pet feeding
