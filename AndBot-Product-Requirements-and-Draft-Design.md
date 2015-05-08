@@ -59,9 +59,10 @@ All the user scenarios will be separated into following three categories:
 * When the robot detected flame, it must trigger loud alarm speaker. 
 
 # System Architecture
-Put diagram here
-Diagram: Tablet, UNO1, UNO2, DUE
+Here is the proposed system architecture:
 All the intelligent modules will be on tablet or on optional ROS board.
+![](https://docs.google.com/drawings/d/1OLJy2XtJEqDVM9ngFmSA43X3o70QNqNm0j4HAXmmKoQ/pub?w=980&h=848)
+
 
 # Technical Solutions in Modules
 To archieve above user scenarios, the following modules needs to be implemented. 
