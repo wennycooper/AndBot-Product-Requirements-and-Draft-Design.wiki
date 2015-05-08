@@ -117,4 +117,7 @@ We MAY also find some 3rd-party implementations in ROS world.
  * Refer to: http://www.webrtc.org/native-code/android
 * We can leverage some open public ICE servers so that there will be only limited server cost
 * Need come up our signaling server, which can use websocket + NodeJS server
- * (KKuei: I've done all of these before, plz check https://www.youtube.com/watch?v=oUA1jU1VvC0)  
+ * (KKuei: I've done all of these before, plz check https://www.youtube.com/watch?v=oUA1jU1VvC0) 
+
+# References
+ 
