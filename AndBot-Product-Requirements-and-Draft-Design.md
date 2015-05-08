@@ -79,14 +79,15 @@ We MAY also find some 3rd-party implementations in ROS world.
  * LiDAR
  * Electronic compass
 * Drive base wheels and construct and update a map
-* We MAY leverage ROS navigation stack,
- * Refer to: http://wiki.ros.org/navigation
+* We MAY leverage ROS gmapping module
+ * Refer to: http://wiki.ros.org/robotino_navigation/Tutorials/Mapping%20with%20Robotino
 
 ## Path Planning Module
 * The robot will be requested by any reason (scheduled notifications, real-time called by beacon ...etc) to move to specified locations and control the orientation.
 * The robot should be able to plan a path (based on above map) to move.
 * While it encountered any unexpected obstacle, it should be able to generate new route and keeping move.
-
+* We MAY leverage ROS navigation stack,
+ * Refer to: http://wiki.ros.org/navigation
 
 ## Object Recognition and Position Measurement Module
 * The robot should be able to recognized "who" so that it can try to close to the "right" person.
