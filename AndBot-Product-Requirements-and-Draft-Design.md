@@ -1,0 +1,119 @@
+Welcome to the AndBot-Product-Requirements-and-Draft-Design wiki!
+# Introduction
+Based on PM's defined feature list and user scenarios, this document will try to come up a rough system design to answer "What it takes".  
+Any alternative solutions will be welcome.
+ 
+# User Scenarios
+All the user scenarios will be separated into following three categories:
+## Home Care
+### Clock Alarm to morning call or take medicine
+* Preset scheduled alarm via tablet
+* When alarmed as scheduled, the robot must move to close to the user and begin to render the notification.
+* The notification can be in speech or in video on tablet. 
+
+### Baby monitor
+* Preset by user
+* When baby cries detected, the robot must move to close to the baby and play baby sounds
+
+### In-Door exercise
+* User initiate the program
+* The robot begin to bring everybody together to singing and dancing
+* With arms movement, head and wheels rotation. 
+
+### Pet feeding
+* Preset the location of dog food
+* Based on schedule, the robot must move to take the dog food onto the bow.
+
+## Home Education & Entertainment
+### Scheduled Learning
+* Based on schedule of varies person, the robot close to the specified user to launch specified app.
+
+### Play Game (Statues, also called "Red light, green light") with kids
+* Players are put together and trigger the robot to play the game
+* The robot as the "Curator" and stands at the end of a field. Other players stand at another end of the field.
+* The Curator turns back to the field, and other players tried to race to across and tag the Curator.
+* Whenever the Curator turn around, the players must freeze in position and hold.
+* The robot begins to detect the player movement
+* If a player is caught moving, the player got lose.
+
+### Karaoke Party
+* Players are put together.
+* With speech, players can request (based on keyword) the robot to play music video.
+* Players sing together.
+
+## Home Surveillance
+### Remote Video Surveillance
+* User can remotely access the robot to watch the video of the camera of the robot.
+* Remote control (Forward/Backward/Left/Right/HeadTurnLeft/HeadTurnRight...etc) the movement of the robot
+
+### Temperature Alarm
+* User preset alarm threshold
+* When the robot detected the temperature greater than the threshold, it must trigger loud alarm speaker.
+
+### Gas Alarm
+* Based on preset threshold, including the nature gas and carbon monoxide
+* When the robot detected the gas concentration greater than the threshold, it must trigger loud alarm speaker.
+
+### Flame Alarm
+* Based on preset threshold
+* When the robot detected flame, it must trigger loud alarm speaker. 
+
+# System Architecture
+Put diagram here
+Diagram: Tablet, UNO1, UNO2, DUE
+All the intelligent modules will be on tablet or on optional ROS board.
+
+# Technical Solutions in Modules
+To archieve above user scenarios, the following modules needs to be implemented. 
+All the module MAY be executed on tablet or on another microprocessor board. 
+Maybe we can find some 3rd-party implementations in ROS. 
+
+## SLAM Module
+* SLAM stands for "Simultaneous Localization and Mapping"
+* The robot must be able to move autonomously
+* The robot must be able to construct and update a map on an unknown environment while simultaneously keeping track its location.
+* May need to add some "standard sensor suite" including:
+** Infrared
+** Ultra-Sound
+** LiDAR
+** Electronic compass
+* Drive base wheels and construct and update a map
+* We MAY leverage ROS navigation stack,
+** Refer to: http://wiki.ros.org/navigation
+
+## Path Planning Module
+* The robot will be requested by any reason (scheduled notifications, real-time called by beacon ...etc) to move to specified locations.
+* The robot should be able to plan a path (based on above map) to move.
+* While it encountered any unexpected obstacle, it should be able to generate new route and keeping move.
+
+
+## Object Recognition and Position Measurement Module
+* The robot should be able to recognized "who" so that it can try to close to the "right" person.
+* We can leverage openCV template matching by preset face image
+** Refer to: http://docs.opencv.org/doc/tutorials/imgproc/histograms/template_matching/template_matching.html
+* The robot also must to able to recognize several specific objects, e.g., cups, bowls, door knob ...etc
+* Must able to measure relative positions between the object and the robot.
+
+## Inverse Kinematics Module
+* As above, once we know the relative positions, we can have wheels to move to close to the object or person.
+* Then we can leverage the inverse kinematics technology to have the robot arms and grasp to rotated to desired angles to get the object.
+* Even more, the robot can carry the object and put it to somewhere desinated. 
+* There are some mature technologies we can use, e.g., 
+** Denavit Hartenberg (DH) parameters and Inverse Jacobian technique.
+
+## Speech Interactions Module
+* This is something like "Siri" or "Okay, Google". We should make a "Okay, Andy".
+* We can leverage Android's SpeechRecognizer service
+** Refer to: http://developer.android.com/reference/android/speech/SpeechRecognizer.html
+* Full speech conversation is too difficult. Instead, we can do only retrieve commands by keywords 
+* If necessary, the robot should respond with speech, e.g., "Yes, master".
+** We can leverage Android's TextToSpeech service 
+** Refer to: http://developer.android.com/reference/android/speech/tts/TextToSpeech.html
+
+## Video call and Control module
+* This is for video call and remote robot control. 
+* We can leverage "webrtc" technology to establish P2P video calls, which can penetrate most NAT/FW.
+** Refer to: http://www.webrtc.org/native-code/android
+* We can leverage some open public ICE servers so that there will be only limited server cost
+* Need come up our signaling server, which can use websocket + NodeJS server
+(I've done all of these, plz check https://www.youtube.com/watch?v=oUA1jU1VvC0)  
