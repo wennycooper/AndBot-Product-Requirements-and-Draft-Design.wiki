@@ -122,4 +122,18 @@ We MAY also find some 3rd-party implementations in ROS world.
  * (KKuei: I've done all of these before, plz check https://www.youtube.com/watch?v=oUA1jU1VvC0) 
 
 # References
- 
+* SLAM: http://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping
+* Path Planning: 
+ * http://en.wikipedia.org/wiki/Mobile_robot_navigation
+ * http://wiki.ros.org/navigation
+* LiDAR: https://www.sparkfun.com/products/13167
+* Object Recognition
+ * http://docs.opencv.org/doc/tutorials/imgproc/histograms/template_matching/template_matching.html
+ * http://docs.opencv.org/doc/tutorials/objdetect/table_of_content_objdetect/table_of_content_objdetect.html
+* Inverse Kinematics
+ * http://en.wikipedia.org/wiki/Inverse_kinematics
+* Voice Interactions 
+ * https://developer.android.com/reference/android/service/voice/VoiceInteractionService.html
+ * http://developer.android.com/reference/android/speech/SpeechRecognizer.html
+* Webrtc
+ * http://www.webrtc.org/native-code/android
