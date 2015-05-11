@@ -66,14 +66,14 @@ All the intelligent modules will be on tablet or on optional ROS board.
 
 # Technical Solutions in Modules
 To achieve above user scenarios, the following modules needs to be implemented.  
-All the module MAY be executed on tablet or on another microprocessor board.  
+All the modules MAY be executed on tablet or on another microprocessor board.  
 We MAY also find some 3rd-party implementations in ROS world.  
 
 ## SLAM Module
 * SLAM stands for "Simultaneous Localization and Mapping"
 * The robot must be able to move autonomously
 * The robot must be able to construct and update a map on an unknown environment while simultaneously keeping track its location.
-* May need to add some "standard sensor suite" including:
+* May need to add some additional "standard sensor suite" including:
  * Infrared
  * Ultra-Sound
  * LiDAR (the most important one)
@@ -124,6 +124,7 @@ We MAY also find some 3rd-party implementations in ROS world.
 # References
 * SLAM
  * http://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping
+ * http://wiki.ros.org/robotino_navigation/Tutorials/Mapping%20with%20Robotino
 * Path Planning 
  * http://en.wikipedia.org/wiki/Mobile_robot_navigation
  * http://wiki.ros.org/navigation
