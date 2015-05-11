@@ -115,7 +115,7 @@ We MAY also find some 3rd-party implementations in ROS world.
 
 ## Video call and Control module
 * This is for remove video surveillance scenario. 
-* We can leverage "webrtc" technology to establish P2P video calls, which can penetrate most NAT/FW.
+* We can leverage "webrtc" technology to establish P2P video calls, which can penetrate most NATs/Firewalls.
  * Refer to: http://www.webrtc.org/native-code/android
 * We can leverage some open public ICE servers so that there will be only limited server cost
 * Need come up our signaling server, which can use websocket + NodeJS server
