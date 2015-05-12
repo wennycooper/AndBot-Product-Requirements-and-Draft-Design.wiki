@@ -4,7 +4,9 @@ Based on PM's defined feature list and user scenarios, this document will try to
 Any alternative solutions will be welcome and appreciated.
  
 # User Scenarios
-Those user scenarios are wrote by PM. They are separated into following three categories:
+Those user scenarios are provided by PM. 
+Be aware that those scenarios are not die hard. They are just give us some hints so that we can think more about what the robot can do for us. They are separated into three categories: Home Care, Home Education & Entertainment and Home Surveillance.
+
 ## Home Care
 ### Clock Alarm for morning call or take medicine
 * Preset scheduled alarm via tablet
