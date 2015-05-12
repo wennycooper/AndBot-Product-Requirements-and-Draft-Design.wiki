@@ -6,7 +6,7 @@ Any alternative solutions will be welcome and appreciated.
 # User Scenarios
 Those user scenarios are wrote by PM. They are separated into following three categories:
 ## Home Care
-### Clock Alarm to morning call or take medicine
+### Clock Alarm for morning call or take medicine
 * Preset scheduled alarm via tablet
 * When alarmed as scheduled, the robot must move to close to the user and begin to render the notification.
 * The notification can be in speech or in video on tablet. 
