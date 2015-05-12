@@ -110,8 +110,9 @@ We MAY also find some 3rd-party implementations in ROS world.
 
 ## Speech Interactions Module
 * This is something like "Siri" or "Okay, Google". We should make a "Okay, Andy".
-* We can leverage Android's SpeechRecognizer service
- * Refer to: http://developer.android.com/reference/android/speech/SpeechRecognizer.html
+* We can leverage several Android's service
+ * https://developer.android.com/reference/android/service/voice/VoiceInteractionService.html
+ * http://developer.android.com/reference/android/speech/SpeechRecognizer.html
 * Full speech conversation is too difficult. Instead, we can do only retrieve commands by keywords 
 * If necessary, the robot should respond with speech, e.g., "Yes, master".
  * We can leverage Android's TextToSpeech service 
