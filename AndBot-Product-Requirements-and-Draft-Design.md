@@ -15,7 +15,7 @@ Be aware that those scenarios are not die hard. They are just give us some hints
 
 ### Baby monitor
 * Preset by user
-* When baby cries detected, the robot must move to close to the baby and play baby sounds
+* When baby cries detected, the robot must move to close to the baby and play baby sounds or stories
 
 ### In-Door exercise
 * User initiate the program
