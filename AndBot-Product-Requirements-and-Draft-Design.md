@@ -27,8 +27,9 @@ Be aware that those scenarios are not die hard. They are just give us some hints
 * Based on schedule, the robot must move to take the dog food onto the bow.
 
 ## Home Education & Entertainment
-### Scheduled Learning
-* Based on schedule of varies person, the robot close to the specified user to launch specified app.
+### Learning
+* Based on schedule or real-time trigger, the robot closes to the specified user to launch specified app.
+* Those apps can be math teaching, spelling teaching, language teaching ...etc
 
 ### Play Game (Statues, also called "Red light, green light") with kids
 * Players are put together and trigger the robot to play the game
