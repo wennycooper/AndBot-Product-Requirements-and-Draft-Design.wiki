@@ -87,6 +87,7 @@ We MAY also find some 3rd-party implementations in ROS world.
 * The robot will be requested by any reason (scheduled notifications, real-time called by beacon ...etc) to move to specified locations and control the orientation.
 * The robot should be able to plan a path (based on above map) to move.
 * While it encountered any unexpected obstacle, it should be able to generate new route and keeping move.
+* Known algorithms: Dijkstra, A*, D*, RRT ...etc
 * We MAY leverage ROS navigation stack,
  * Refer to: http://wiki.ros.org/navigation
 
