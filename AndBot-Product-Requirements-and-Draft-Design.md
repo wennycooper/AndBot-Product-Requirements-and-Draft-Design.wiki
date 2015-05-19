@@ -105,7 +105,7 @@ We MAY also find some 3rd-party implementations in ROS world.
 ## Inverse Kinematics Module
 * As above, once we know the relative positions, we can have wheels to move to close to the object or person.
 * Then we can leverage the inverse kinematics technology to have the robot arms and grasp to rotated to desired angles to get the object.
-* Even more, the robot can carry the object and put it to somewhere desinated. 
+* Even more, the robot can carry the object and put it to somewhere destinated. 
 * There are some mature technologies we can use, e.g., 
  * Denavit Hartenberg (DH) parameters and Inverse Jacobian technique.
 
