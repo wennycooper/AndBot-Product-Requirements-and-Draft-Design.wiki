@@ -128,6 +128,15 @@ We MAY also find some 3rd-party implementations in ROS world.
 * Need come up our signaling server, which can use websocket + NodeJS server
  * (KKuei: I've done all of these before, plz check https://www.youtube.com/watch?v=oUA1jU1VvC0) 
 
+# Implementation Priorities (draft)
+* Telepresence module
+* SLAM 
+* Path Planning
+* Object Recognition
+* Voice Interaction
+* Inverse Kinematics
+
+
 # References
 * SLAM
  * http://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping
