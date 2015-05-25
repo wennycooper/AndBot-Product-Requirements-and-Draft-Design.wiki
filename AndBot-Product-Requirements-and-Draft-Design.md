@@ -120,7 +120,7 @@ We MAY also find some 3rd-party implementations in ROS world.
  * We can leverage Android's TextToSpeech service 
  * Refer to: http://developer.android.com/reference/android/speech/tts/TextToSpeech.html
 
-## Video call and Control module (or so-called TelePresence module)
+## Video call and Control module (or so-called Telepresence module)
 * This is for remove video surveillance scenario. 
 * We can leverage "webrtc" technology to establish P2P video calls, which can penetrate most NATs/Firewalls.
  * Refer to: http://www.webrtc.org/native-code/android
