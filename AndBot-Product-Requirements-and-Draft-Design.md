@@ -13,7 +13,7 @@ Be aware that those scenarios are not die hard. They are just give us some hints
 * When alarmed as scheduled, the robot must move to close to the user and begin to render the notification.
 * The notification can be in speech or in video on tablet. 
 
-### Baby monitor
+### Baby monitor or Babysitter
 * Preset by user
 * When baby cries detected, the robot must move to close to the baby and play baby sounds or stories
 
@@ -81,6 +81,7 @@ We MAY also find some 3rd-party implementations in ROS world.
  * Ultra-Sound
  * LiDAR (the most important one)
  * Electronic compass
+ * Kinect
 * Drive base wheels and construct and update a map
 * We MAY leverage ROS gmapping module
  * http://wiki.ros.org/robotino_navigation/Tutorials/Mapping%20with%20Robotino
