@@ -73,6 +73,7 @@ All the modules MAY be executed on tablet or on another microprocessor board.
 We MAY also find some 3rd-party implementations in ROS world.  
 
 ## Remotely Auto-Upgrade 
+* Remotely auto-upgrade software on Tablet
 * Remotely auto-upgrade software on ROS board
 * Remotely auto-upgrade firmware on Arduino boards
 * Each robot will be assigned an unique "robotId"
