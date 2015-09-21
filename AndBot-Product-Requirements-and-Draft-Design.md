@@ -64,7 +64,7 @@ Be aware that those scenarios are not die hard. They are just give us some hints
 # System Architecture
 Here is the proposed system architecture: 
 All the intelligent modules will be on tablet or on ROS board.
-![](https://docs.google.com/drawings/d/1OLJy2XtJEqDVM9ngFmSA43X3o70QNqNm0j4HAXmmKoQ/pub?w=980&h=848)
+![](https://docs.google.com/drawings/d/1OLJy2XtJEqDVM9ngFmSA43X3o70QNqNm0j4HAXmmKoQ/edit?usp=sharing)
 
 
 # Technical Solutions in Modules
