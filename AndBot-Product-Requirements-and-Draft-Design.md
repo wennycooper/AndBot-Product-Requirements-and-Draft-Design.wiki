@@ -63,7 +63,7 @@ Be aware that those scenarios are not die hard. They are just give us some hints
 
 # System Architecture
 Here is the proposed system architecture: 
-All the intelligent modules will be on tablet or on optional ROS board.
+All the intelligent modules will be on tablet or on ROS board.
 ![](https://docs.google.com/drawings/d/1OLJy2XtJEqDVM9ngFmSA43X3o70QNqNm0j4HAXmmKoQ/pub?w=980&h=848)
 
 
@@ -115,8 +115,8 @@ We MAY also find some 3rd-party implementations in ROS world.
  * http://wiki.ros.org/gmapping?distro=indigo
 
 ## Speech Interactions Module
-* This is something like "Siri" or "Okay, Google". We should make a "Okay, Andy".
-* We can leverage several Android's service
+* This is something like "Siri" or "Okay, Google". We should make a "Okay, Andbot".
+* We can leverage several Android's services
  * https://developer.android.com/reference/android/service/voice/VoiceInteractionService.html
  * http://developer.android.com/reference/android/speech/SpeechRecognizer.html
 * Full speech conversation is too difficult. Instead, we can do only retrieve commands by keywords 
@@ -132,24 +132,25 @@ We MAY also find some 3rd-party implementations in ROS world.
 * The robot also must be able to recognize several specific objects, e.g., cups, bowls, door knob ...etc
 * Must be able to measure relative positions between the object and the robot.
 
-## Inverse Kinematics Module
+## Arms Manipulation
 * As above, once we know the relative positions, we can have wheels to move to close to the object or person.
 * Then we can leverage the inverse kinematics technology to have the robot arms and grasp to rotated to desired angles to get the object.
 * Even more, the robot can carry the object and put it to somewhere destinated. 
-* There are some mature technologies we can use, e.g., 
- * Denavit Hartenberg (DH) parameters and Inverse Jacobian technique.
+* We will leverage ROS MoveIt,  http://moveit.ros.org/
 
 
 
 
 
 # Implementation Priorities (draft)
-* Telepresence module
+* Remotely Auto Upgrade
+* Control by Mobile App
+* Telepresence & Teleop
+* Navigation & Obstacles Avoidance  
 * SLAM 
-* Path Planning
-* Object Recognition
-* Voice Interaction
-* Inverse Kinematics
+* Computer Vision & Object Recognition
+* Speech Interaction
+* Arms Manipulation
 
 
 # References
@@ -166,7 +167,7 @@ We MAY also find some 3rd-party implementations in ROS world.
  * http://docs.opencv.org/doc/tutorials/objdetect/table_of_content_objdetect/table_of_content_objdetect.html
 * Inverse Kinematics
  * http://en.wikipedia.org/wiki/Inverse_kinematics
-* Voice Interactions 
+* Speech Interactions 
  * https://developer.android.com/reference/android/service/voice/VoiceInteractionService.html
  * http://developer.android.com/reference/android/speech/SpeechRecognizer.html
 * Webrtc
