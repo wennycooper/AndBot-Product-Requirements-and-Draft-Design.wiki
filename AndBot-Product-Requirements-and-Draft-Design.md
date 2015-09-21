@@ -72,31 +72,60 @@ To achieve above user scenarios, the following modules needs to be implemented.
 All the modules MAY be executed on tablet or on another microprocessor board.  
 We MAY also find some 3rd-party implementations in ROS world.  
 
-## SLAM Module
-* SLAM stands for "Simultaneous Localization and Mapping"
-* The robot must be able to move autonomously
-* The robot must be able to construct and update a map on an unknown environment while simultaneously keeping track its location.
-* May need to add some additional "standard sensor suite" including:
- * Infrared
- * Ultra-Sound
- * LiDAR (the most important one)
- * Electronic compass
- * Kinect
-* Drive base wheels and construct and update a map
-* We MAY leverage ROS gmapping module
- * http://wiki.ros.org/robotino_navigation/Tutorials/Mapping%20with%20Robotino
- * http://wiki.ros.org/loam_back_and_forth
+## Remotely Auto-Upgrade 
+* Remotely auto-upgrade software on ROS board
+* Remotely auto-upgrade firmware on Arduino boards
+* Each robot will be assigned an unique "robotId"
+* Upgrade by specified "robotId"
 
-## Path Planning Module
-* The robot will be requested by any reason (scheduled notifications, real-time called by beacon ...etc) to move to specified locations and control the orientation.
-* The robot should be able to plan a path (based on above map) to move.
+## Control by Mobile App
+* Android mobile app
+* iOS mobile app
+* Control base movement
+* Control arms movement
+* We need provide ROS API and Denis's team will develop apps
+ 
+## Telepresence and Teleop
+* This is for remote participation scenario. 
+* We can leverage "webrtc" technology to establish P2P video calls, which can penetrate most NATs/Firewalls.
+ * Refer to: http://www.webrtc.org/native-code/android
+* We can leverage some open public ICE servers so that there will be only limited server cost
+* Need come up our signaling server, which can use websocket + NodeJS server
+ * (KKuei: I've done all of these before, plz check https://www.youtube.com/watch?v=oUA1jU1VvC0) 
+
+
+## Navigation & Obstacle Avoidance
+* The robot will be requested by any reason (scheduled notifications, real-time called by beacon ...etc) to move to specified goal and heading.
+* The robot should be able to plan a path (based on scanned map) to move.
 * While it encountered any unexpected obstacle, it should be able to generate new route and keeping move.
  * so-called "Obstacles-Avoidance"
 * Known algorithms: Dijkstra, A*, D*, RRT ...etc
-* We MAY leverage ROS navigation stack,
+* We will leverage ROS navigation stack,
  * Refer to: http://wiki.ros.org/navigation
 
-## Object Recognition and Position Measurement Module
+
+## SLAM Module
+* SLAM stands for "Simultaneous Localization and Mapping"
+* The robot must be able to construct and update a map on an unknown environment while simultaneously keeping track its location.
+* Must integrate with some sensors including:
+ * LiDAR (the most important one)
+ * Electronic compass
+ * RGB-D sensors (ex. Kinect or XtionPro Live ...etc)
+* We will leverage ROS gmapping module
+ * http://wiki.ros.org/gmapping?distro=indigo
+
+## Speech Interactions Module
+* This is something like "Siri" or "Okay, Google". We should make a "Okay, Andy".
+* We can leverage several Android's service
+ * https://developer.android.com/reference/android/service/voice/VoiceInteractionService.html
+ * http://developer.android.com/reference/android/speech/SpeechRecognizer.html
+* Full speech conversation is too difficult. Instead, we can do only retrieve commands by keywords 
+* If necessary, the robot should respond with speech, e.g., "Yes, master".
+ * We can leverage Android's TextToSpeech service 
+ * Refer to: http://developer.android.com/reference/android/speech/tts/TextToSpeech.html
+
+
+## Computer Vision and Object Recognition
 * The robot should be able to recognized "who" so that it can try to close to the "right" person.
 * We can leverage OpenCV template matching by preset face images
  * Refer to: http://docs.opencv.org/doc/tutorials/imgproc/histograms/template_matching/template_matching.html
@@ -110,23 +139,9 @@ We MAY also find some 3rd-party implementations in ROS world.
 * There are some mature technologies we can use, e.g., 
  * Denavit Hartenberg (DH) parameters and Inverse Jacobian technique.
 
-## Speech Interactions Module
-* This is something like "Siri" or "Okay, Google". We should make a "Okay, Andy".
-* We can leverage several Android's service
- * https://developer.android.com/reference/android/service/voice/VoiceInteractionService.html
- * http://developer.android.com/reference/android/speech/SpeechRecognizer.html
-* Full speech conversation is too difficult. Instead, we can do only retrieve commands by keywords 
-* If necessary, the robot should respond with speech, e.g., "Yes, master".
- * We can leverage Android's TextToSpeech service 
- * Refer to: http://developer.android.com/reference/android/speech/tts/TextToSpeech.html
 
-## Video call and Control module (or so-called Telepresence module)
-* This is for remove video surveillance scenario. 
-* We can leverage "webrtc" technology to establish P2P video calls, which can penetrate most NATs/Firewalls.
- * Refer to: http://www.webrtc.org/native-code/android
-* We can leverage some open public ICE servers so that there will be only limited server cost
-* Need come up our signaling server, which can use websocket + NodeJS server
- * (KKuei: I've done all of these before, plz check https://www.youtube.com/watch?v=oUA1jU1VvC0) 
+
+
 
 # Implementation Priorities (draft)
 * Telepresence module
