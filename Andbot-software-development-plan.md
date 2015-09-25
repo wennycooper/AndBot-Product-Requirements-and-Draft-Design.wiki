@@ -118,7 +118,7 @@ All the modules were executed on tablet or on ROS board.
 * SLAM
  * http://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping
  * http://wiki.ros.org/robotino_navigation/Tutorials/Mapping%20with%20Robotino
-* Path Planning 
+* Navigation
  * http://en.wikipedia.org/wiki/Mobile_robot_navigation
  * http://wiki.ros.org/navigation
 * LiDAR
