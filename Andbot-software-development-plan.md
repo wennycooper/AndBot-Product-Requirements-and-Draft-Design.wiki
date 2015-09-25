@@ -2,18 +2,25 @@
 # Introduction
 This document list and Andbot software module list and development plan.
 
-# User Scenarios
+# High-Level User Scenarios
 
 ## Open Box
+### Tablet app to guide the user to download mobile app and subsequence setup procedures
+### Mobile app to connected to robot and provisioning Wifi configuration to Andbot
+### Mobile app to command the robot to move
+### Mobile app to command the robot arms
 
 ## Auto-Upgrade over the air
+### Tablet as GUI 
 
 ## Telepresence and Teleop
+### TBD
 
 ## Navigation to a goal
+### TBD
 
 ## Speech command
-
+### TBD
 
 
 # System Architecture
@@ -52,9 +59,9 @@ All the modules were executed on tablet or on ROS board.
 *Refer to KKuei's work: https://github.com/oudeis/therobot/tree/master/webrtcProject
 
 ## Navigation & Obstacle Avoidance
-*This makes the robot to be able to go to a specified goal.
+* This makes the robot to be able to go to a specified goal.
 * We will leverage ROS navigation stack,
- * Refer to: http://wiki.ros.org/navigation
+* Refer to: http://wiki.ros.org/navigation
 
 ## SLAM Module
 * SLAM stands for "Simultaneous Localization and Mapping"
@@ -68,7 +75,7 @@ All the modules were executed on tablet or on ROS board.
 * We will develop a mobile app to display the map and user can specify where the robot to go.
 
 
-## Speech Interactions Module
+## Speech Interactions
 * This is something like "Siri" or "Okay, Google". We should make a "Okay, Andbot".
 * We can leverage several Android's services
  * https://developer.android.com/reference/android/service/voice/VoiceInteractionService.html
@@ -96,8 +103,8 @@ All the modules were executed on tablet or on ROS board.
 
 
 
-# Implementation Priorities (draft)
-* Remotely Auto Upgrade
+# Implementation Priorities & Schedules (draft)
+* Auto Upgrade OTA
 * Control by Mobile App
 * Telepresence & Teleop
 * Navigation & Obstacles Avoidance  
