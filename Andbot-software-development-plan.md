@@ -51,12 +51,12 @@ All the modules were executed on tablet or on ROS board.
 * Taipei team will develop ROS API and Denis's team will develop mobile apps
  
 ## Telepresence and Teleop
-*This is for remote participation scenario. 
-*We MAY leverage "webrtc" technology to establish P2P video calls, which can penetrate most NATs/Firewalls.
-*App on Tablet
-*App on Mobile
-*Refer to http://www.doublerobotics.com/ 
-*Refer to KKuei's work: https://github.com/oudeis/therobot/tree/master/webrtcProject
+* This is for remote participation scenario. 
+* We MAY leverage "webrtc" technology to establish P2P video calls, which can penetrate most NATs/Firewalls.
+* App on Tablet
+* App on Mobile
+* Refer to http://www.doublerobotics.com/ 
+* Refer to KKuei's work: https://github.com/oudeis/therobot/tree/master/webrtcProject
 
 ## Navigation & Obstacle Avoidance
 * This makes the robot to be able to go to a specified goal.
