@@ -29,7 +29,7 @@ All the intelligent modules will be on tablet or on ROS board.
 
 ![](https://docs.google.com/drawings/d/1OLJy2XtJEqDVM9ngFmSA43X3o70QNqNm0j4HAXmmKoQ/pub?w=1514&h=1336)
 
-[Proposed Architecture](https://docs.google.com/drawings/d/1OLJy2XtJEqDVM9ngFmSA43X3o70QNqNm0j4HAXmmKoQ/edit?usp=sharing)
+[Proposed Architecture in google doc](https://docs.google.com/drawings/d/1OLJy2XtJEqDVM9ngFmSA43X3o70QNqNm0j4HAXmmKoQ/edit?usp=sharing)
 
 # Technical Modules to be developed
 To achieve above user scenarios, the following modules needs to be implemented.  
