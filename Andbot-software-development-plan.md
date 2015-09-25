@@ -24,8 +24,8 @@ This document list and Andbot software module list and development plan.
 
 
 # System Architecture
-Here is the proposed system architecture: 
-All the intelligent modules will be on tablet or on ROS board.
+* Here is the proposed system architecture: 
+* All the intelligent modules will be on tablet or on ROS board.
 
 ![](https://docs.google.com/drawings/d/1OLJy2XtJEqDVM9ngFmSA43X3o70QNqNm0j4HAXmmKoQ/pub?w=1514&h=1336)
 
