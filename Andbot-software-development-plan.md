@@ -38,14 +38,18 @@ This document describes Andbot software module list and development plan.
 [Proposed Architecture in google doc](https://docs.google.com/drawings/d/1OLJy2XtJEqDVM9ngFmSA43X3o70QNqNm0j4HAXmmKoQ/edit?usp=sharing)
 
 # Technical Modules to be developed
-To achieve above user scenarios, the following modules needs to be implemented.  
-All the modules were executed on tablet or on ROS board.  
+* To achieve above user scenarios, the following features needs to be implemented.  
+* Each feature should be formed as a software development project.  
 
+## Open Box App
+* Open Box app on tablet
+* Open Box app on Mobile phone
 
 ## Auto-Upgrade OTA 
-* Remotely auto-upgrade software on Tablet
-* Remotely auto-upgrade software on ROS board
+* Remotely auto-upgrade app on Tablet
+* Remotely auto-upgrade app on ROS board
 * Remotely auto-upgrade firmware on Arduino boards
+* Auto-Upgrade server and web UI on AWS
 * Each robot will be assigned an unique "robotId"
 * Upgrade by specified "robotId"
 
