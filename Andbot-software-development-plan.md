@@ -12,9 +12,14 @@ This document describes Andbot software module list and development plan.
 
 ## Auto-Upgrade over the air
 * Tablet as GUI 
+** Robot automatically check latest updates and download firmware in background
+** When firmware downloaded, prompt messages to user to confirm the upgrade
+ 
 
 ## Telepresence and Teleop
-* TBD
+* User can use PC or mobile phone to call the robot to establish the telepresence session.
+* When the session established, the two-way audio and video media are delivered.
+* User can even remotely operate the robot movement via mobile app.
 
 ## Navigation to a goal
 * TBD
