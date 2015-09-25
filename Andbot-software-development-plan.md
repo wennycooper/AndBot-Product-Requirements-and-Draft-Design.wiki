@@ -110,14 +110,14 @@ All the modules were executed on tablet or on ROS board.
 
 
 # Implementation Priorities & Schedules (draft)
-* Auto Upgrade OTA
-* Control by Mobile App
-* Telepresence & Teleop
-* Navigation & Obstacles Avoidance  
-* SLAM 
-* Computer Vision & Object Recognition
-* Speech Interaction
-* Arms Manipulation
+* Auto Upgrade OTA (Taipei team)
+* Control by Mobile App (Denis's team)
+* Telepresence & Teleop (Denis's team)
+* Navigation & Obstacles Avoidance  (Taipei team)
+* SLAM (Taipei team)
+* Computer Vision & Object Recognition (TBD)
+* Speech Interaction (TBD)
+* Arms Manipulation (TBD)
 
 
 # References
