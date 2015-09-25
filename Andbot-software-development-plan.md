@@ -22,9 +22,10 @@ This document describes Andbot software module list and development plan.
 * User can even remotely operate the robot movement via mobile app.
 
 ## Navigation to a goal
-* TBD
+* User can use mobile phone app to display the map and command the robot to go to a goal.
 
 ## Speech command
+* Dialog-based speech interactions
 * TBD
 
 
