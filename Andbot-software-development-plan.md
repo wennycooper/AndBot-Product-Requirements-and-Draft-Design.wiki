@@ -1,14 +1,14 @@
 
 # Introduction
-This document list and Andbot software module list and development plan.
+This document describes Andbot software module list and development plan.
 
 # High-Level User Scenarios
 
 ## Open Box
-* Tablet app to guide the user to download mobile app and subsequence setup procedures
-* Mobile app to connected to robot and provisioning Wifi configuration to Andbot
-* Mobile app to command the robot to move
-* Mobile app to command the robot arms
+* Tablet app to guide the user to download mobile app and subsequent setup procedures
+* Mobile app to connect to robot and provisioning WiFi configuration to Andbot
+* Mobile app to command the robot's base movement
+* Mobile app to command the robot's arms movement 
 
 ## Auto-Upgrade over the air
 * Tablet as GUI 
