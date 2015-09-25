@@ -5,22 +5,22 @@ This document list and Andbot software module list and development plan.
 # High-Level User Scenarios
 
 ## Open Box
-### Tablet app to guide the user to download mobile app and subsequence setup procedures
-### Mobile app to connected to robot and provisioning Wifi configuration to Andbot
-### Mobile app to command the robot to move
-### Mobile app to command the robot arms
+* Tablet app to guide the user to download mobile app and subsequence setup procedures
+* Mobile app to connected to robot and provisioning Wifi configuration to Andbot
+* Mobile app to command the robot to move
+* Mobile app to command the robot arms
 
 ## Auto-Upgrade over the air
-### Tablet as GUI 
+* Tablet as GUI 
 
 ## Telepresence and Teleop
-### TBD
+* TBD
 
 ## Navigation to a goal
-### TBD
+* TBD
 
 ## Speech command
-### TBD
+* TBD
 
 
 # System Architecture
